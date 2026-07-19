@@ -125,7 +125,8 @@
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      white-space: nowrap;
       justify-content: center;
     }
 
@@ -133,6 +134,25 @@
       background: none;
       -webkit-text-fill-color: #fb923c;
       font-size: 2rem;
+    }
+
+    @media (max-width: 550px) {
+      .hero h1 {
+        font-size: 1.4rem;
+        gap: 8px;
+      }
+      .hero h1 i {
+        font-size: 1.3rem;
+      }
+    }
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 1.2rem;
+        gap: 6px;
+      }
+      .hero h1 i {
+        font-size: 1.1rem;
+      }
     }
 
     .stats-card {
@@ -451,43 +471,43 @@
 </div>
 
 <script>
-  // ==================== 30 NEW LINKS (landslidegraphsystems.com) ====================
+  // ==================== 30 NEW LINKS (heeddialscary.com) ====================
   const ALL_LINKS = [
-    "https://landslidegraphsystems.com/nzrwgda6hh?key=c6f059a3b9aa87c2fd0ca5f43defac6a",
-    "https://landslidegraphsystems.com/s12zt5d1r?key=840e712dc108bf92cf5001aa1dbe0a0c",
-    "https://landslidegraphsystems.com/xaghqd09?key=a5d89d404d7140f4aa63ebf5e8a709a0",
-    "https://landslidegraphsystems.com/hsickt55qe?key=7dc207aefde35244cd2a5647a56d2f6c",
-    "https://landslidegraphsystems.com/bjmwygsed?key=02cf8dd84912c6ef7cdab41935c606f3",
-    "https://landslidegraphsystems.com/uvijq8as0t?key=3673f4b12697c175ac200ffbecc0faa0",
-    "https://landslidegraphsystems.com/wr7e3pnk?key=116fed30504fa7e834d9077575aae32f",
-    "https://landslidegraphsystems.com/ryuwadw9?key=5f38280a0c99a9d700d1ef98f8411623",
-    "https://landslidegraphsystems.com/gnyndusc?key=c8edfa3f78b8cd2342216c671c69a822",
-    "https://landslidegraphsystems.com/euz7v45uwm?key=031b139db7d040cd37fab0af72466cfe",
-    "https://landslidegraphsystems.com/zaztja73z?key=688ee02a17b5debc0815988114e1ea58",
-    "https://landslidegraphsystems.com/ju6j4fye3?key=cede67ea6d3de5970df2d9cb82689876",
-    "https://landslidegraphsystems.com/z7pkrgt3?key=5e6cd2e0b50876ab522f081b4f2b0c4d",
-    "https://landslidegraphsystems.com/tznuh1zwq?key=02d1cd1780fb9bcba6fdb42a59e47ebd",
-    "https://landslidegraphsystems.com/gdn3fciw?key=8e0c9c2f32472880b5c761dc41780895",
-    "https://landslidegraphsystems.com/puczbifkzx?key=1842882f2893fe0c2e5b568c30e4073a",
-    "https://landslidegraphsystems.com/gz9muqz7?key=08d8e5299dfda5bac5831b10190f28de",
-    "https://landslidegraphsystems.com/yhdnt6yy4?key=95663f41a10c8da431bcbde79303a2d1",
-    "https://landslidegraphsystems.com/tduxtyp7?key=5986949b33591c8867dba86479d2c54b",
-    "https://landslidegraphsystems.com/pjtq22sue?key=afdb52abe76cb63cffc1d767fec77331",
-    "https://landslidegraphsystems.com/pqqx4fa3?key=9580699a250ec40743b1079f95e2e9d6",
-    "https://landslidegraphsystems.com/k9jjh7p3q?key=012588d1936429249c923506beb0d981",
-    "https://landslidegraphsystems.com/pfps2hbzx0?key=588a208fb0cb4039e7f2c6d40f334029",
-    "https://landslidegraphsystems.com/vg09c8x7?key=695e658e0aa49b59b0dc89d23971a581",
-    "https://landslidegraphsystems.com/c4fmht5gu?key=264a9725f99d55008ae6978dcf1f81fc",
-    "https://landslidegraphsystems.com/wtw3rziu?key=3d05c54f1bdb6fa619d9f6357a3191e4",
-    "https://landslidegraphsystems.com/iwzffzey?key=3149caa58aa16329da042c7787b5375a",
-    "https://landslidegraphsystems.com/m9dgqgdc4?key=258cc00f07d51ec4dafbf9e78dc30f60",
-    "https://landslidegraphsystems.com/wwaugz8h0g?key=82e0cd2122951f478330dc7c2a86306f",
-    "https://landslidegraphsystems.com/uchr2jpx?key=72cc47a9ef3d6ca784f47077b99ad88e"
+    "https://heeddialscary.com/ycivgmvd?key=37a5e3b85f863902fa73b83655272b19",
+    "https://heeddialscary.com/fyhp7qepi?key=63827934a80c2c7672d244435676f8c3",
+    "https://heeddialscary.com/h0wnmh3hp?key=bedaf53dfd318dec7c5b51436d2fa0dd",
+    "https://heeddialscary.com/rkyrf7w1xk?key=a3c5dd036a2a06acc236b907ea444336",
+    "https://heeddialscary.com/k918mj2hrd?key=9735e139502df0ce3ff746a73553d0e4",
+    "https://heeddialscary.com/wkuabt6y?key=079ede14ffdaccbb9b7f35d1dde12831",
+    "https://heeddialscary.com/hhtxj9cb?key=09f5f9360139ceceab6063c47fb34fd8",
+    "https://heeddialscary.com/wuq4bk2jbc?key=11def6cb4f12a7647038253671a5e5b9",
+    "https://heeddialscary.com/vibt81gcva?key=6c95865c20a5b6117ed1fadcc2a22f2b",
+    "https://heeddialscary.com/fc4w00kgx?key=908ca37553e87c3964b47b65440bd2b5",
+    "https://heeddialscary.com/x1yguhti?key=5eaee3e601a2c1347c6fd072428cf535",
+    "https://heeddialscary.com/z0upsbmrmx?key=0f9978c44ae4e0c286ee65b7f1777ea4",
+    "https://heeddialscary.com/qjey11k5t?key=807ddb8a378e64805f76446c251171ad",
+    "https://heeddialscary.com/j28xtqccv5?key=6a3f8c77ca7a5ab72cb780b5628e8269",
+    "https://heeddialscary.com/p6yejavr?key=a3be0affd8fe48ee3ac8bf32b8e94a9d",
+    "https://heeddialscary.com/f5a65f5dce?key=e477f41ca6ced9d6f1f2d96c852836cf",
+    "https://heeddialscary.com/gt2cpqqs?key=264d39bad7ab974166bbb189ab9c5de7",
+    "https://heeddialscary.com/hsszbgnc?key=63036d7c80c0b4d3da55458b0720cb58",
+    "https://heeddialscary.com/buxr2gadwa?key=0cbf42ae1d132487e80b93f7ac921b85",
+    "https://heeddialscary.com/pzwz8b47r?key=01967707c6a1117c8454200946655324",
+    "https://heeddialscary.com/h1mjs696?key=9263136798ba40ef4846fac0a97dbe5c",
+    "https://heeddialscary.com/d1hih0zk?key=77c60f5d6560083cbfd7960ba672d6bc",
+    "https://heeddialscary.com/vrdj63rn5?key=a70db7f2d31226f2f30b57edddbd7f72",
+    "https://heeddialscary.com/vijxm664c?key=c021ab15e18012f3576bbebc4a0efd4c",
+    "https://heeddialscary.com/uk9a1r2b?key=cef4c4d97474565815489cc4c9771aff",
+    "https://heeddialscary.com/mr67dhhnsf?key=8ce4d8ef273002c511cba15b900f1c9b",
+    "https://heeddialscary.com/h76zxere?key=c5c8d5201c130b04cec821998d42a9d8",
+    "https://heeddialscary.com/nvhafhkv?key=e81af1a2a8dd74794a36ad29c0617ef5",
+    "https://heeddialscary.com/ms57em3pa6?key=116647ae0948514f3985cb2818d56873",
+    "https://heeddialscary.com/pwe1mejyg?key=5a37c1c93877253e30bcd70052e7d3a3"
   ];
 
   // ========== USER-FRIENDLY & AD-COMPLIANT OFFER NAMES (30 unique, gentle and clear) ==========
   const OFFER_NAMES = [
-    "🌟 Daily Welcome Gift", "🎁 Simple Bonus Pack", "💎 Easy Reward Gem", "⚡ Quick Access Pass", "🍀 Lucky Spot Token",
+    "🌟 Daily Spot Gift", "🎁 Simple Bonus Pack", "💎 Easy Reward Gem", "⚡ Quick Access Pass", "🍀 Lucky Spot Token",
     "🏆 Friendly Milestone", "🚀 Smooth Boost Voucher", "🎯 Clear Bonus Target", "🔑 Gentle Vault Key", "📀 Basic Digital Pack",
     "🕹️ Casual Gamer Perk", "🎧 Calm Audio Reward", "📱 Light Mobile Bonus", "💡 Bright Daily Deal", "🛡️ Cozy Secure Plus",
     "📚 Warm Insider Pass", "🎨 Kind Creator Kit", "⚙️ Simple Utility Perk", "🔔 Soft Flash Alert", "🌐 Gentle Web Access",
@@ -513,7 +533,7 @@
 
   // Get persistent shuffled order for this user
   function getShuffledIndices() {
-    const ORDER_KEY = "rewardSpotShuffledOrderV1";
+    const ORDER_KEY = "rewardSpotShuffledOrderV2";
     const saved = localStorage.getItem(ORDER_KEY);
     if (saved) {
       const parsed = JSON.parse(saved);
@@ -545,8 +565,8 @@
   const TOTAL_OFFERS = 30;
   let clickCounts = new Array(TOTAL_OFFERS).fill(0);
   let claimedStatus = new Array(TOTAL_OFFERS).fill(false);
-  const STORAGE_KEY = "rewardSpotClicksV1";
-  const CLAIMED_KEY = "rewardSpotClaimedV1";
+  const STORAGE_KEY = "rewardSpotClicksV2";
+  const CLAIMED_KEY = "rewardSpotClaimedV2";
 
   function loadCounts() {
     const saved = localStorage.getItem(STORAGE_KEY);
